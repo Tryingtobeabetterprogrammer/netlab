@@ -3,14 +3,14 @@ import math
 
 X = [
     [0, 0],
-    [0, 1],
+    [0, 1],#dataset
     [1, 0],
     [1, 1]
 ]
 
 Y = [
     0,
-    1,
+    1,#dataset
     1,
     0
 ]
@@ -18,6 +18,7 @@ Y = [
 
 def sigmoid(x):
     return 1 / (1 + math.exp(-x)) 
+        # sigmoid=1/1+e^-x
 w11 = random.uniform(-1, 1)
 w21 = random.uniform(-1, 1)
 
